@@ -1,2 +1,19 @@
-# Credit_Card_Financial_Dashboard
-Credit Card Financial dashboard analyzing credit card sales by region,country,state ,product and customer segment, providing insights into sales trends
+Credit Card Financial Dashboard
+
+Project Overview
+Interactive Power BI dashboard analyzing credit card sales and customer performance across regions, countries, states, products, and customer segments to track revenue and sales trends.
+
+Dashboard Preview
+
+Tools & Skills Used
+
+• Power BI: Interactive visuals, KPI cards, slicers, and drill-down reporting
+• Power Query: Data cleaning, transformation, and formatting
+• DAX: Custom calculated columns and measures
+• Data Sources: credit_card.csv and customer.csv
+
+Key Insights
+
+• Tracks total revenue, transaction volume, and customer distribution by region and state.
+• Compares product categories and customer segments to highlight top-performing areas.
+• Identifies seasonal and monthly sales trends to support business decisions.
