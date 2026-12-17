@@ -1,9 +1,14 @@
 Credit Card Financial Dashboard
 
 Project Overview
+
 Interactive Power BI dashboard analyzing credit card sales and customer performance across regions, countries, states, products, and customer segments to track revenue and sales trends.
 
 Dashboard Preview
+
+View both dashboard reports directly in your browser without downloading the .pbix file:
+• Credit Card Sales Report Customer.pdf — Customer demographics, segments, and regional distribution
+• Credit Card Sales Report Transcation.pdf — Credit card transactions, revenue, and product performance
 
 Tools & Skills Used
 
